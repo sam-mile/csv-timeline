@@ -1,0 +1,2 @@
+[console_scripts]
+csv-timeline = csv_timeline.cli:main
